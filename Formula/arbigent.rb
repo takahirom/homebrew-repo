@@ -4,8 +4,8 @@
 class Arbigent < Formula
   desc "Zero to AI agent testing in minutes for Android, iOS, and Web apps. Arbigent's intuitive UI and powerful code interface make it accessible to everyone, while its scenario breakdown feature ensures scalability for even the most complex tasks."
   homepage ""
-  url "https://github.com/takahirom/arbigent/releases/download/0.90.0/arbigent-0.90.0.tar.gz"
-  sha256 "2bbecf8dc74ffe91019b9858b06987ae1399f1f2dbc4d9242f54b21e85c73089"
+  url "https://github.com/takahirom/arbigent/releases/download/0.90.1/arbigent-0.90.1.tar.gz"
+  sha256 "2fba02f219dbde13a63ccdae39d7547d67fc8c1e37511055476d1617dad070a9"
   license "Apache-2.0"
 
   # depends_on "cmake" => :build
